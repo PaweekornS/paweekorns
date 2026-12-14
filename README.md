@@ -15,7 +15,7 @@
 <img src="assets/ocean/divider.svg" width="100%" alt="">
 
 <p align="center">
-  <img src="assets/ocean/awards.svg" width="100%" alt="Awards and competitions. 1st place, AI Benchmark 2026, meeting minutes summarization. 1st place, SuperAI Engineer Season 5 Audio Understanding hackathon. 2nd place, SuperAI Engineer Season 5 Crime Charges Analysis hackathon. 2nd place, AI Benchmark 2025, ASR track. Joined SEA x OpenAI Hackathon 2026.">
+  <img src="assets/ocean/awards.svg" width="100%" alt="Awards and competitions, all as a team. 1st place, AI Benchmark 2026, meeting minutes summarization. 1st place, SuperAI Engineer Season 5 Audio Understanding hackathon. 2nd place, SuperAI Engineer Season 5 Crime Charges Analysis hackathon. 2nd place, AI Benchmark 2025, ASR track. Joined SEA x OpenAI Hackathon 2026.">
 </p>
 
 <img src="assets/ocean/divider.svg" width="100%" alt="">

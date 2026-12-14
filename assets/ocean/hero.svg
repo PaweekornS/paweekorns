@@ -28,7 +28,7 @@
       </path>
     </g>
     <text x="420" y="92" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="url(#title)">Paweekorn S.</text>
-    <text x="420" y="128" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="16" fill="#3BC9DB">Agentic AI · Computer Vision · Thai NLP · Software Eng · HPC (Slurm)<tspan fill="#E6F7FF">_<animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+    <text x="420" y="128" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="16" fill="#3BC9DB">Agentic AI · Computer Vision · Thai NLP · Software Engineering · HPC (Slurm)<tspan fill="#E6F7FF">_<animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></tspan></text>
     <text x="420" y="156" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#9CC3D9">Computer Engineering @ KMUTT  ·  Research Assistant @ NECTEC  ·  Bangkok</text>
   </g>
 </svg>
