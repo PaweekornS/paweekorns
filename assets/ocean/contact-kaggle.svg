@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="40" viewBox="0 0 119 40" role="img" aria-label="Kaggle">
+  <rect x="0.5" y="0.5" width="118" height="39" rx="20" fill="#0B2A44" stroke="#1F5A7C"/>
+  <text x="25" y="27" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="20" font-weight="700" fill="#20BEFF">k</text>
+  <text x="44" y="25" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" fill="#E6F7FF">Kaggle</text>
+  <text x="101" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" fill="#3BC9DB">↗</text>
+</svg>

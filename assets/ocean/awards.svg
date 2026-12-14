@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290" role="img" aria-label="Awards and competitions">
+  <rect width="840" height="290" rx="16" fill="#071C30" stroke="#123E5C"/>
+  <text x="32" y="44" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#E6F7FF">Awards <tspan fill="#3BC9DB">&amp;</tspan> competitions</text>
+  <rect x="32" y="56" width="56" height="3" rx="1.5" fill="#3BC9DB"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14">
+    <g transform="translate(32 84)">
+      <rect width="74" height="26" rx="13" fill="#3BC9DB"/>
+      <text x="37" y="18" text-anchor="middle" font-weight="700" fill="#06182B">1st</text>
+      <text x="92" y="18" fill="#D6EEF8"><tspan font-weight="600" fill="#E6F7FF">AI Benchmark 2026</tspan>  ·  Meeting minutes summarization</text>
+    </g>
+    <g transform="translate(32 122)">
+      <rect width="74" height="26" rx="13" fill="#3BC9DB"/>
+      <text x="37" y="18" text-anchor="middle" font-weight="700" fill="#06182B">1st</text>
+      <text x="92" y="18" fill="#D6EEF8"><tspan font-weight="600" fill="#E6F7FF">SuperAI Engineer Season 5</tspan>  ·  Audio Understanding hackathon</text>
+    </g>
+    <g transform="translate(32 160)">
+      <rect width="74" height="26" rx="13" fill="#7FDBFF"/>
+      <text x="37" y="18" text-anchor="middle" font-weight="700" fill="#06182B">2nd</text>
+      <text x="92" y="18" fill="#D6EEF8"><tspan font-weight="600" fill="#E6F7FF">SuperAI Engineer Season 5</tspan>  ·  Crime Charges Analysis hackathon</text>
+    </g>
+    <g transform="translate(32 198)">
+      <rect width="74" height="26" rx="13" fill="#7FDBFF"/>
+      <text x="37" y="18" text-anchor="middle" font-weight="700" fill="#06182B">2nd</text>
+      <text x="92" y="18" fill="#D6EEF8"><tspan font-weight="600" fill="#E6F7FF">AI Benchmark 2025</tspan>  ·  ASR track</text>
+    </g>
+    <g transform="translate(32 236)">
+      <rect width="74" height="26" rx="13" fill="none" stroke="#1F5A7C"/>
+      <text x="37" y="18" text-anchor="middle" font-weight="700" fill="#6F97B0">Joined</text>
+      <text x="92" y="18" fill="#D6EEF8"><tspan font-weight="600" fill="#E6F7FF">SEA x OpenAI Hackathon 2026</tspan></text>
+    </g>
+  </g>
+</svg>

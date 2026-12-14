@@ -1,39 +1,28 @@
-# About me:
-- Computer Engineering student at King Mongkut University of Thonbuti (KMUTT)
-- GDGoC at KMUTT (Academic Team)
-- Currently interested in ThaiNLP and LLM
-- Research Assistant (RA) at NECTEC
+<p align="center">
+  <img src="assets/ocean/hero.svg" width="100%" alt="Paweekorn S. Agentic AI, Computer Vision, Thai NLP, Software Engineering, HPC with Slurm. Computer Engineering at KMUTT, Research Assistant at NECTEC, Bangkok.">
+</p>
 
-## Competitions
-- ExxonMobil Bootcathon 2024 (Analytics/ML track)
-- Research2Market KMUTT
-- AI Benchmark 2025: 2nd place in ASR track 
+<p align="center">
+  <a href="https://www.linkedin.com/in/paweekorns"><img src="assets/ocean/contact-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.kaggle.com/paweekorns"><img src="assets/ocean/contact-kaggle.svg" height="40" alt="Kaggle"></a>&nbsp;
+  <a href="https://huggingface.co/PaweekornSora"><img src="assets/ocean/contact-huggingface.svg" height="40" alt="Hugging Face"></a>
+</p>
 
-### SuperAI Engineer Season 5
-**Team Hackathon**
-- 1st place: Audio Understanding
-- 2nd place: Crime Charges Analysis
-- Honorable Mention: Demand Forecasting
+<p align="center">
+  <img src="assets/ocean/about.svg" width="100%" alt="About me, written as a Slurm batch script. Account: Computer Engineering at KMUTT. Partition: Research Assistant at NECTEC. GPU: A100 on LANTA (ThaiSC). Modules: SuperAI Engineer Season 5, GDGoC KMUTT Academic Team. Stack: vLLM, MS-Swift, Qdrant, Neo4j, Redis, Postgres. Focus: agentic AI, computer vision, Thai NLP, plus software engineering and HPC. Based in Bangkok. Job status: running.">
+</p>
 
-## Tech Stacks
+<img src="assets/ocean/divider.svg" width="100%" alt="">
 
-### Programming language
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+<p align="center">
+  <img src="assets/ocean/awards.svg" width="100%" alt="Awards and competitions. 1st place, AI Benchmark 2026, meeting minutes summarization. 1st place, SuperAI Engineer Season 5 Audio Understanding hackathon. 2nd place, SuperAI Engineer Season 5 Crime Charges Analysis hackathon. 2nd place, AI Benchmark 2025, ASR track. Joined SEA x OpenAI Hackathon 2026.">
+</p>
 
-### Database
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+<img src="assets/ocean/divider.svg" width="100%" alt="">
 
-### Web Development
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### Machine Learning
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+<p align="center">
+  <img src="assets/ocean/stack.svg" width="100%" alt="Tech stack. Languages: Python, SQL, TypeScript, JavaScript. ML and LLM: PyTorch, scikit-learn, OpenCV, LangChain, vLLM, MS-Swift. Web: React, Next.js, Node.js, FastAPI, Streamlit. Databases: PostgreSQL, MySQL, MariaDB, Redis, Qdrant, Neo4j. HPC: Slurm, Apptainer, Linux.">
+</p>
+<p align="center">
+  <img src="assets/ocean/footer.svg" width="100%" alt="exit. logout. Thanks for stopping by">
+</p>

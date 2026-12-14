@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="24" viewBox="0 0 840 24" aria-hidden="true">
+  <path d="M0 12 Q 17.5 4 35 12 T 70 12 T 105 12 T 140 12 T 175 12 T 210 12 T 245 12 T 280 12 T 315 12 T 350 12 T 385 12 T 420 12 T 455 12 T 490 12 T 525 12 T 560 12 T 595 12 T 630 12 T 665 12 T 700 12 T 735 12 T 770 12 T 805 12 T 840 12 T 875 12 T 910 12" fill="none" stroke="#3BC9DB" stroke-width="2" stroke-linecap="round" opacity="0.7">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-70 0" dur="4s" repeatCount="indefinite"/>
+  </path>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="416" viewBox="0 0 840 416" role="img" aria-label="About me">
+  <rect x="0.5" y="0.5" width="839" height="415" rx="16" fill="#071C30" stroke="#123E5C"/>
+  <path d="M16 0.5 H824 A15.5 15.5 0 0 1 839.5 16 V34 H0.5 V16 A15.5 15.5 0 0 1 16 0.5 Z" fill="#0B2A44"/>
+  <circle cx="22" cy="17" r="6" fill="#FF6B6B"/><circle cx="42" cy="17" r="6" fill="#FFD166"/><circle cx="62" cy="17" r="6" fill="#3BC9DB"/>
+  <text x="420" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#6F97B0">paweekorn.slurm — lanta</text>
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13">
+    <text x="34" y="70" fill="#1F5A7C" text-anchor="end">1</text><text x="56" y="70"><tspan fill="#4F7A94">#!/bin/bash</tspan></text>
+    <text x="34" y="91" fill="#1F5A7C" text-anchor="end">2</text><text x="56" y="91"><tspan fill="#6F97B0">#SBATCH </tspan><tspan fill="#3BC9DB">--job-name=</tspan><tspan fill="#E6F7FF">paweekorn</tspan></text>
+    <text x="34" y="112" fill="#1F5A7C" text-anchor="end">3</text><text x="56" y="112"><tspan fill="#6F97B0">#SBATCH </tspan><tspan fill="#3BC9DB">--account=</tspan><tspan fill="#E6F7FF">cpe-kmutt</tspan><tspan x="386" fill="#4F7A94" font-style="italic"># Computer Engineering @ KMUTT</tspan></text>
+    <text x="34" y="133" fill="#1F5A7C" text-anchor="end">4</text><text x="56" y="133"><tspan fill="#6F97B0">#SBATCH </tspan><tspan fill="#3BC9DB">--partition=</tspan><tspan fill="#E6F7FF">nectec</tspan><tspan x="386" fill="#4F7A94" font-style="italic"># Research Assistant</tspan></text>
+    <text x="34" y="154" fill="#1F5A7C" text-anchor="end">5</text><text x="56" y="154"><tspan fill="#6F97B0">#SBATCH </tspan><tspan fill="#3BC9DB">--gres=</tspan><tspan fill="#E6F7FF">gpu:a100</tspan><tspan x="386" fill="#4F7A94" font-style="italic"># LANTA · ThaiSC</tspan></text>
+    <text x="34" y="175" fill="#1F5A7C" text-anchor="end">6</text><text x="56" y="175"><tspan fill="#6F97B0">#SBATCH </tspan><tspan fill="#3BC9DB">--time=</tspan><tspan fill="#E6F7FF">UNLIMITED</tspan><tspan x="386" fill="#4F7A94" font-style="italic"># still learning</tspan></text>
+    <text x="34" y="196" fill="#1F5A7C" text-anchor="end">7</text>
+    <text x="34" y="217" fill="#1F5A7C" text-anchor="end">8</text><text x="56" y="217"><tspan fill="#7FDBFF">module load </tspan><tspan fill="#E6F7FF">superai/ss5 gdgoc-kmutt/academic</tspan></text>
+    <text x="34" y="238" fill="#1F5A7C" text-anchor="end">9</text><text x="56" y="238"><tspan fill="#7FDBFF">apptainer exec </tspan><tspan fill="#E6F7FF">stack.sif</tspan><tspan fill="#4F7A94" font-style="italic">  # vLLM · MS-Swift · Qdrant · Neo4j · Redis · Postgres</tspan></text>
+    <text x="34" y="259" fill="#1F5A7C" text-anchor="end">10</text>
+    <text x="34" y="280" fill="#1F5A7C" text-anchor="end">11</text><text x="56" y="280"><tspan fill="#7FDBFF">srun </tspan><tspan fill="#E6F7FF">python </tspan><tspan fill="#9EE6C9">research.py</tspan><tspan fill="#6F97B0"> \</tspan></text>
+    <text x="34" y="301" fill="#1F5A7C" text-anchor="end">12</text><text x="56" y="301"><tspan fill="#3BC9DB">    --focus </tspan><tspan fill="#E6F7FF">agentic-ai computer-vision thai-nlp</tspan><tspan fill="#6F97B0"> \</tspan></text>
+    <text x="34" y="322" fill="#1F5A7C" text-anchor="end">13</text><text x="56" y="322"><tspan fill="#3BC9DB">    --also  </tspan><tspan fill="#E6F7FF">software-eng hpc</tspan><tspan fill="#6F97B0"> \</tspan></text>
+    <text x="34" y="343" fill="#1F5A7C" text-anchor="end">14</text><text x="56" y="343"><tspan fill="#3BC9DB">    --from  </tspan><tspan fill="#E6F7FF">bangkok</tspan><tspan fill="#3BC9DB"> --locale </tspan><tspan fill="#E6F7FF">th_TH</tspan></text>
+  </g>
+  
+  <line x1="34" y1="370" x2="806" y2="370" stroke="#123E5C"/>
+  <text x="34" y="396" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13">
+    <tspan fill="#7FDBFF">$</tspan><tspan fill="#D6EEF8"> sbatch paweekorn.slurm  →  Submitted batch job </tspan><tspan fill="#FFD166">2026</tspan>
+  </text>
+  <g transform="translate(710 380)">
+    <rect width="96" height="22" rx="11" fill="#0E4A6E"/>
+    <circle cx="14" cy="11" r="4" fill="#3BC9DB"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="26" y="15" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700" fill="#E6F7FF">RUNNING</text>
+  </g>
+</svg>
